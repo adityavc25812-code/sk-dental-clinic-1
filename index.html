@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SK Dental Clinic | Premium Dental Care & Aesthetics</title>
+    <meta name="description" content="Experience modern, gentle, and premium dental care at SK Dental Clinic under Dr. Suresh Kumar. Book your appointment online today.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <a href="#" class="logo" id="logo-link">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2C6.5 2 2 6.5 2 12c0 3.5 2.5 6.5 6 7.5V22l4-2 4 2v-2.5c3.5-1 6-4 6-7.5 0-5.5-4.5-10-10-10z"/>
+                        <path d="M12 6c-1.5 0-3 1-3 3 0 1.5 1 2.5 3 2.5s3-1 3-2.5c0-2-1.5-3-3-3z"/>
+                    </svg>
+                </span>
+                <span class="logo-text">SK <span class="accent-text">Dental</span></span>
+            </a>
+            
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#quiz" class="nav-link">Smile Assessment</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="status-indicator-wrapper">
+                    <span class="status-dot green" id="status-dot"></span>
+                    <span class="status-text" id="status-text">Open Now</span>
+                </div>
+                <a href="#booking" class="btn btn-primary btn-sm" id="nav-book-btn">Book Appointment</a>
+                <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-hero">✨ Trusted Dental Excellence</div>
+                    <h1 class="hero-title">Experience Modern Dentistry With a Gentle Touch</h1>
+                    <p class="hero-subtitle">At SK Dental Clinic, we combine advanced digital dental technology with a warm, caring environment to give you the beautiful, healthy smile you deserve.</p>
+                    <div class="hero-actions">
+                        <a href="#booking" class="btn btn-primary btn-lg">Schedule Appointment</a>
+                        <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+                    </div>
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">✔️</span>
+                            <span>Pain-Free Techniques</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">✔️</span>
+                            <span>ISO Certified Sterilization</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="image-bg-effect"></div>
+                    <img src="images/hero.png" alt="SK Dental Clinic Modern Interior" class="hero-img" id="hero-img">
+                    <div class="floating-card reviews-card">
+                        <div class="avatar-group">
+                            <div class="avatar">👨‍⚕️</div>
+                            <div class="avatar">👩</div>
+                            <div class="avatar">🧑</div>
+                        </div>
+                        <div class="reviews-info">
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                            <span class="rating-text">4.9/5 (500+ Reviews)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container grid-stats">
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-patients">5000+</div>
+                    <div class="stat-label">Happy Patients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-success">99.8%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-experience">12+</div>
+                    <div class="stat-label">Years of Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="stat-doctors">4.9⭐</div>
+                    <div class="stat-label">Google Rating</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">What We Do</span>
+                    <h2 class="section-title">Comprehensive Care For Your Smile</h2>
+                    <p class="section-subtitle">We offer a full range of dental treatments using state-of-the-art equipment to ensure optimal comfort and long-lasting results.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card" data-service="preventive">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="M9 11l2 2 4-4"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-name">Preventive Dentistry</h3>
+                        <p class="service-desc">Routine checkups, high-tech scaling, digital X-rays, and cavity prevention to keep your teeth healthy and clean.</p>
+                        <button class="btn-link learn-more-btn">Read Details &rarr;</button>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card" data-service="cosmetic">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-name">Cosmetic Dentistry</h3>
+                        <p class="service-desc">Transform your smile with advanced teeth whitening, premium porcelain veneers, and custom smile makeovers.</p>
+                        <button class="btn-link learn-more-btn">Read Details &rarr;</button>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card" data-service="implants">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-name">Dental Implants</h3>
+                        <p class="service-desc">Permanent, natural-looking tooth replacement solution. Re-establish chewing power and smile confidence.</p>
+                        <button class="btn-link learn-more-btn">Read Details &rarr;</button>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card" data-service="orthodontics">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="9" y1="3" x2="9" y2="21"/>
+                                <line x1="15" y1="3" x2="15" y2="21"/>
+                                <line x1="3" y1="9" x2="21" y2="9"/>
+                                <line x1="3" y1="15" x2="21" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-name">Orthodontics & Aligners</h3>
+                        <p class="service-desc">Modern metal braces and advanced clear aligners (Invisalign) to straighten teeth discreetly and comfortably.</p>
+                        <button class="btn-link learn-more-btn">Read Details &rarr;</button>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card" data-service="pediatric">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                <line x1="15" y1="9" x2="15.01" y2="9"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-name">Pediatric Dentistry</h3>
+                        <p class="service-desc">Fun, anxiety-free dental care for children. Cultivating positive habits and healthy smiles from a young age.</p>
+                        <button class="btn-link learn-more-btn">Read Details &rarr;</button>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card" data-service="emergency">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-name">Emergency Dentistry</h3>
+                        <p class="service-desc">Immediate relief for toothaches, chipped teeth, swelling, or trauma. We accommodate same-day emergency slots.</p>
+                        <button class="btn-link learn-more-btn">Read Details &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Modal -->
+        <div class="modal" id="service-modal" aria-hidden="true" role="dialog">
+            <div class="modal-overlay"></div>
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Close modal">&times;</button>
+                <div class="modal-body" id="modal-body-content">
+                    <!-- Dynamic Content Inserted by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Smile Assessment Quiz -->
+        <section class="quiz-section" id="quiz">
+            <div class="container">
+                <div class="quiz-container-inner">
+                    <div class="quiz-info">
+                        <span class="section-tag invert">Interactive Tool</span>
+                        <h2 class="section-title text-white">Find Your Ideal Smile Plan</h2>
+                        <p class="text-light">Answer 3 simple questions in our dynamic smile assessor, and get professional dental recommendations instantly!</p>
+                        <div class="quiz-visual-box">
+                            <div class="quiz-step-progress">
+                                <div class="progress-bar-fill" id="quiz-progress-bar"></div>
+                            </div>
+                            <div class="step-counter" id="quiz-step-counter">Step 1 of 3</div>
+                        </div>
+                    </div>
+                    <div class="quiz-box" id="quiz-box">
+                        <!-- Step 1 -->
+                        <div class="quiz-step active" id="quiz-step-1">
+                            <h3 class="quiz-question">1. What is your primary dental concern or goal?</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option-btn" data-answer="cleaning">General checkup, scaling & clean look</button>
+                                <button class="quiz-option-btn" data-answer="whitening">Yellow teeth, stains, or dull color</button>
+                                <button class="quiz-option-btn" data-answer="aligning">Crooked teeth, gaps, crowding</button>
+                                <button class="quiz-option-btn" data-answer="implants">Missing tooth or teeth</button>
+                                <button class="quiz-option-btn" data-answer="pain">Toothache, sensitivity, bleeding gums</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="quiz-step" id="quiz-step-2">
+                            <h3 class="quiz-question">2. When was your last professional dental checkup?</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option-btn" data-answer="recent">Within the last 6 months</button>
+                                <button class="quiz-option-btn" data-answer="mid">6 to 12 months ago</button>
+                                <button class="quiz-option-btn" data-answer="long">1 to 2 years ago</button>
+                                <button class="quiz-option-btn" data-answer="none">More than 2 years ago / Can't remember</button>
+                            </div>
+                            <div class="quiz-step-nav">
+                                <button class="btn btn-secondary btn-sm" id="quiz-prev-2">&larr; Back</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="quiz-step" id="quiz-step-3">
+                            <h3 class="quiz-question">3. Are you currently experiencing any discomfort or pain?</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option-btn" data-answer="no">No discomfort, just want to check/beautify</button>
+                                <button class="quiz-option-btn" data-answer="mild">Mild sensitivity to hot, cold, or sweets</button>
+                                <button class="quiz-option-btn" data-answer="sharp">Sharp, throbbing, or persistent pain</button>
+                                <button class="quiz-option-btn" data-answer="bleeding">Bleeding gums while brushing or flossing</button>
+                            </div>
+                            <div class="quiz-step-nav">
+                                <button class="btn btn-secondary btn-sm" id="quiz-prev-3">&larr; Back</button>
+                            </div>
+                        </div>
+
+                        <!-- Result Slide -->
+                        <div class="quiz-step" id="quiz-result">
+                            <div class="quiz-result-header">
+                                <span class="result-badge">Your Recommendation</span>
+                                <h3 class="quiz-result-title" id="quiz-result-title">Personalized Smile Care Plan</h3>
+                            </div>
+                            <p class="quiz-result-text" id="quiz-result-text">Based on your selections, we've prepared a customized plan details.</p>
+                            <div class="quiz-recommended-service" id="quiz-recommended-service">
+                                <!-- Dynamic Service Card loaded here -->
+                            </div>
+                            <div class="quiz-result-actions">
+                                <button class="btn btn-primary" id="quiz-book-shortcut">Pre-fill & Book Treatment</button>
+                                <button class="btn btn-outline" id="quiz-restart">Retake Quiz</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-section" id="about">
+            <div class="container grid-about">
+                <div class="about-image-column">
+                    <div class="about-image-box">
+                        <div class="about-experience-badge">
+                            <span class="badge-num">12+</span>
+                            <span class="badge-label">Years of Care</span>
+                        </div>
+                        <img src="images/dentist.png" alt="Dr. Suresh Kumar lead dentist" class="about-dentist-img">
+                    </div>
+                </div>
+                <div class="about-content-column">
+                    <span class="section-tag">Meet Dr. Suresh Kumar</span>
+                    <h2 class="section-title">Leading With Compassion & Precision</h2>
+                    <p class="about-bio-intro">Dr. Suresh Kumar (BDS, MDS - Oral & Maxillofacial Implantology) is a dedicated dental specialist committed to restoring clinical health and aesthetic confidence.</p>
+                    <p class="about-bio-text">For over a decade, Dr. SK and his team have believed in a patient-first approach. We understand that visiting a dentist can be intimidating, which is why we invest in pain-free, digital-guided dentistry to make your appointment as smooth, relaxing, and positive as possible.</p>
+                    
+                    <div class="about-features-grid">
+                        <div class="about-feature-item">
+                            <div class="feat-icon">🏆</div>
+                            <div class="feat-text">
+                                <h4>MDS Specialist</h4>
+                                <p>Specialized training in complex implantology and restorative dentistry.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature-item">
+                            <div class="feat-icon">🍃</div>
+                            <div class="feat-text">
+                                <h4>Anxiety-Free Visit</h4>
+                                <p>Relaxing treatment rooms and optional gentle conscious sedation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking-section" id="booking">
+            <div class="container">
+                <div class="booking-box">
+                    <div class="booking-info-pane">
+                        <span class="section-tag invert">Easy Scheduling</span>
+                        <h2 class="section-title text-white">Book Your Visit Online</h2>
+                        <p class="text-light">Select a date, time, and service. Our team will verify your slot and contact you via call or WhatsApp within 30 minutes.</p>
+                        
+                        <div class="contact-strip">
+                            <div class="contact-strip-item">
+                                <span class="c-icon">📞</span>
+                                <div>
+                                    <div class="c-label">Emergency Call</div>
+                                    <div class="c-val">+91 98765 43210</div>
+                                </div>
+                            </div>
+                            <div class="contact-strip-item">
+                                <span class="c-icon">💬</span>
+                                <div>
+                                    <div class="c-label">WhatsApp Support</div>
+                                    <div class="c-val">+91 98765 43211</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Wizard Booking Form -->
+                    <div class="booking-form-pane" id="booking-wizard">
+                        <!-- Progress Header -->
+                        <div class="wizard-header">
+                            <div class="wizard-steps-indicator">
+                                <div class="wizard-step-node active" id="wizard-node-1">1</div>
+                                <div class="wizard-step-line"></div>
+                                <div class="wizard-step-node" id="wizard-node-2">2</div>
+                                <div class="wizard-step-line"></div>
+                                <div class="wizard-step-node" id="wizard-node-3">3</div>
+                            </div>
+                            <div class="wizard-step-title" id="wizard-step-title">Select Treatment</div>
+                        </div>
+
+                        <form id="appointment-form" novalidate>
+                            <!-- Step 1: Service Select -->
+                            <div class="wizard-pane active" id="wizard-pane-1">
+                                <label class="form-label">Which service do you need?</label>
+                                <div class="booking-services-options">
+                                    <label class="booking-service-radio">
+                                        <input type="radio" name="booking-service" value="preventive" checked>
+                                        <span class="radio-card">
+                                            <span class="radio-title">Preventive Dentistry</span>
+                                            <span class="radio-detail">Checkups, Scaling, Cleanings</span>
+                                        </span>
+                                    </label>
+                                    <label class="booking-service-radio">
+                                        <input type="radio" name="booking-service" value="cosmetic">
+                                        <span class="radio-card">
+                                            <span class="radio-title">Cosmetic Dentistry</span>
+                                            <span class="radio-detail">Whitening, Veneers, Smile Makeover</span>
+                                        </span>
+                                    </label>
+                                    <label class="booking-service-radio">
+                                        <input type="radio" name="booking-service" value="implants">
+                                        <span class="radio-card">
+                                            <span class="radio-title">Dental Implants</span>
+                                            <span class="radio-detail">Single tooth, Full mouth restorations</span>
+                                        </span>
+                                    </label>
+                                    <label class="booking-service-radio">
+                                        <input type="radio" name="booking-service" value="orthodontics">
+                                        <span class="radio-card">
+                                            <span class="radio-title">Orthodontics & Aligners</span>
+                                            <span class="radio-detail">Braces & Invisible Aligners</span>
+                                        </span>
+                                    </label>
+                                    <label class="booking-service-radio">
+                                        <input type="radio" name="booking-service" value="pediatric">
+                                        <span class="radio-card">
+                                            <span class="radio-title">Pediatric Dentistry</span>
+                                            <span class="radio-detail">Kids dental treatments & advice</span>
+                                        </span>
+                                    </label>
+                                    <label class="booking-service-radio">
+                                        <input type="radio" name="booking-service" value="emergency">
+                                        <span class="radio-card">
+                                            <span class="radio-title">Emergency Care</span>
+                                            <span class="radio-detail">Severe tooth pain or physical injury</span>
+                                        </span>
+                                    </label>
+                                </div>
+                                <div class="wizard-footer">
+                                    <span></span> <!-- spacing -->
+                                    <button type="button" class="btn btn-primary" id="wizard-next-1">Next Step &rarr;</button>
+                                </div>
+                            </div>
+
+                            <!-- Step 2: Date & Time -->
+                            <div class="wizard-pane" id="wizard-pane-2">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="booking-date" class="form-label">Preferred Date</label>
+                                        <input type="date" id="booking-date" name="booking-date" class="form-control" required>
+                                        <span class="error-msg" id="err-date">Please select a valid future date.</span>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Preferred Time Slot</label>
+                                    <div class="time-slots-grid" id="time-slots-container">
+                                        <label class="time-slot-radio">
+                                            <input type="radio" name="booking-time" value="09:30 AM" checked>
+                                            <span>09:30 AM</span>
+                                        </label>
+                                        <label class="time-slot-radio">
+                                            <input type="radio" name="booking-time" value="11:00 AM">
+                                            <span>11:00 AM</span>
+                                        </label>
+                                        <label class="time-slot-radio">
+                                            <input type="radio" name="booking-time" value="12:30 PM">
+                                            <span>12:30 PM</span>
+                                        </label>
+                                        <label class="time-slot-radio">
+                                            <input type="radio" name="booking-time" value="03:30 PM">
+                                            <span>03:30 PM</span>
+                                        </label>
+                                        <label class="time-slot-radio">
+                                            <input type="radio" name="booking-time" value="05:00 PM">
+                                            <span>05:00 PM</span>
+                                        </label>
+                                        <label class="time-slot-radio">
+                                            <input type="radio" name="booking-time" value="06:30 PM">
+                                            <span>06:30 PM</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="wizard-footer">
+                                    <button type="button" class="btn btn-secondary" id="wizard-prev-2-btn">&larr; Back</button>
+                                    <button type="button" class="btn btn-primary" id="wizard-next-2">Next Step &rarr;</button>
+                                </div>
+                            </div>
+
+                            <!-- Step 3: Contact details -->
+                            <div class="wizard-pane" id="wizard-pane-3">
+                                <div class="form-group">
+                                    <label for="booking-name" class="form-label">Full Name</label>
+                                    <input type="text" id="booking-name" name="booking-name" class="form-control" placeholder="e.g. Rahul Sharma" required>
+                                    <span class="error-msg" id="err-name">Full name is required (min 3 letters).</span>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="booking-phone" class="form-label">Phone Number</label>
+                                        <input type="tel" id="booking-phone" name="booking-phone" class="form-control" placeholder="10-digit mobile number" required>
+                                        <span class="error-msg" id="err-phone">Please enter a valid 10-digit phone number.</span>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="booking-email" class="form-label">Email Address</label>
+                                        <input type="email" id="booking-email" name="booking-email" class="form-control" placeholder="e.g. name@example.com" required>
+                                        <span class="error-msg" id="err-email">Please enter a valid email address.</span>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-notes" class="form-label">Optional Notes / Symptoms</label>
+                                    <textarea id="booking-notes" name="booking-notes" class="form-control text-area" placeholder="Describe any dental concern or requests..."></textarea>
+                                </div>
+                                <div class="wizard-footer">
+                                    <button type="button" class="btn btn-secondary" id="wizard-prev-3-btn">&larr; Back</button>
+                                    <button type="submit" class="btn btn-success" id="wizard-submit">Confirm Booking</button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <!-- Success Screen -->
+                        <div class="wizard-success-pane" id="wizard-success">
+                            <div class="success-icon-box">
+                                <svg class="checkmark" viewBox="0 0 52 52">
+                                    <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                                </svg>
+                            </div>
+                            <h3 class="success-title">Appointment Requested!</h3>
+                            <p class="success-text">Thank you, <span id="summary-name" class="highlight-text">Patient</span>. Your request has been queued. We will call you or send a WhatsApp confirmation for your selected slot:</p>
+                            <div class="booking-receipt">
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Service:</span>
+                                    <span class="receipt-val" id="summary-service">Preventive Care</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Date & Time:</span>
+                                    <span class="receipt-val" id="summary-datetime">May 28, 2026 at 11:00 AM</span>
+                                </div>
+                                <div class="receipt-row">
+                                    <span class="receipt-label">Status:</span>
+                                    <span class="receipt-val badge-pending">Awaiting Verification</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" id="wizard-reset-btn">Book Another Appointment</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Carousel Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Testimonials</span>
+                    <h2 class="section-title">What Our Patients Say</h2>
+                    <p class="section-subtitle">Real feedback from patients who experienced our professional care and comfort first-hand.</p>
+                </div>
+
+                <div class="carousel-container">
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track" id="carousel-track">
+                            <!-- Card 1 -->
+                            <div class="testimonial-slide">
+                                <div class="test-card">
+                                    <div class="test-stars">⭐⭐⭐⭐⭐</div>
+                                    <p class="test-quote">"Dr. Suresh Kumar explained the dental implant procedure in detail and made me feel completely relaxed. The treatment was absolutely painless, and the clinic's hygiene standards are excellent."</p>
+                                    <div class="test-user">
+                                        <div class="test-user-avatar">👨</div>
+                                        <div>
+                                            <h4 class="test-user-name">Amit Sharma</h4>
+                                            <span class="test-user-role">Dental Implant Patient</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="testimonial-slide">
+                                <div class="test-card">
+                                    <div class="test-stars">⭐⭐⭐⭐⭐</div>
+                                    <p class="test-quote">"My daughter was always terrified of dentists. Dr. SK was so gentle, patient, and friendly. She actually left the clinic smiling after her cavity treatment. Highly recommend for children!"</p>
+                                    <div class="test-user">
+                                        <div class="test-user-avatar">👩</div>
+                                        <div>
+                                            <h4 class="test-user-name">Priya Patel</h4>
+                                            <span class="test-user-role">Mother of 7-year-old</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="testimonial-slide">
+                                <div class="test-card">
+                                    <div class="test-stars">⭐⭐⭐⭐⭐</div>
+                                    <p class="test-quote">"Got clear aligners done here. The scanning process was high-tech and fast, and the treatment plan was explained transparently. Very happy with my newly aligned smile!"</p>
+                                    <div class="test-user">
+                                        <div class="test-user-avatar">🧑</div>
+                                        <div>
+                                            <h4 class="test-user-name">Rohan Mehta</h4>
+                                            <span class="test-user-role">Invisalign Patient</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel navigation -->
+                    <div class="carousel-nav">
+                        <button class="carousel-btn btn-prev" id="carousel-prev" aria-label="Previous Review">&larr;</button>
+                        <div class="carousel-dots" id="carousel-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="carousel-btn btn-next" id="carousel-next" aria-label="Next Review">&rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container faq-grid-wrapper">
+                <div class="faq-left-pane">
+                    <span class="section-tag">Got Questions?</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p>Have inquiries regarding bookings, payments, dental insurance, or general treatment concerns? Find quick answers here.</p>
+                    <a href="#contact" class="btn btn-secondary btn-sm">Ask Custom Question</a>
+                </div>
+                <div class="faq-accordion-pane">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>Does the clinic accept health and dental insurance?</span>
+                            <span class="faq-icon-arrow">+</span>
+                        </button>
+                        <div class="faq-answer-panel">
+                            <p>Yes, we partner with major insurance companies. We also support cashless claims for eligible dental surgical procedures. Contact our desk with your policy details before your visit for instant verification.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>Is parking available at SK Dental Clinic?</span>
+                            <span class="faq-icon-arrow">+</span>
+                        </button>
+                        <div class="faq-answer-panel">
+                            <p>Yes, there is dedicated visitor car and two-wheeler parking directly in front of the clinic complex, free of charge.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>What are your sterilization protocols?</span>
+                            <span class="faq-icon-arrow">+</span>
+                        </button>
+                        <div class="faq-answer-panel">
+                            <p>Patient safety is our highest priority. We run a Class B autoclave sterilization protocol, package all instruments in single-use sterile pouches, and disinfect dental chairs and suites thoroughly after every patient session.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-question-btn" aria-expanded="false">
+                            <span>How often should I get scaling (teeth cleaning) done?</span>
+                            <span class="faq-icon-arrow">+</span>
+                        </button>
+                        <div class="faq-answer-panel">
+                            <p>We recommend a professional checkup and scaling twice a year (every 6 months) to remove stubborn plaque, prevent gum recession, and identify micro-cavities before they turn painful.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-cards-grid">
+                    <!-- Timing card -->
+                    <div class="contact-card border-accent">
+                        <div class="c-card-icon">🕒</div>
+                        <h3>Opening Hours</h3>
+                        <div class="hours-list">
+                            <div class="hours-row">
+                                <span>Mon - Sat</span>
+                                <strong>09:00 AM - 07:00 PM</strong>
+                            </div>
+                            <div class="hours-row">
+                                <span>Sunday</span>
+                                <strong class="text-error">Closed (By Appointment Only)</strong>
+                            </div>
+                        </div>
+                        <div class="live-status-card" id="live-status-footer">
+                            <span class="status-dot green" id="footer-status-dot"></span>
+                            <span id="footer-status-text">Clinic is Open Now</span>
+                        </div>
+                    </div>
+
+                    <!-- Contact Details Card -->
+                    <div class="contact-card">
+                        <div class="c-card-icon">📍</div>
+                        <h3>Find Us</h3>
+                        <p class="address-text">102, Ground Floor, Ocean Heights Plaza, Sector 15, Near Central Park, Metro Gate 2, City Centre.</p>
+                        <div class="contact-links">
+                            <a href="tel:+919876543210" class="c-link">📞 +91 98765 43210</a>
+                            <a href="mailto:info@skdentalclinic.com" class="c-link">✉️ info@skdentalclinic.com</a>
+                        </div>
+                    </div>
+
+                    <!-- Visual Map mockup -->
+                    <div class="contact-card map-mockup-card">
+                        <div class="map-styled-background">
+                            <div class="map-grid-lines"></div>
+                            <div class="map-pin">📍</div>
+                            <div class="map-pin-pulse"></div>
+                            <div class="map-tooltip">
+                                <strong>SK Dental Clinic</strong><br>
+                                Sector 15 Plaza
+                            </div>
+                        </div>
+                        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm map-btn">Get Directions &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M12 2C6.5 2 2 6.5 2 12c0 3.5 2.5 6.5 6 7.5V22l4-2 4 2v-2.5c3.5-1 6-4 6-7.5 0-5.5-4.5-10-10-10z"/>
+                        </svg>
+                    </span>
+                    <span class="logo-text">SK <span class="accent-text">Dental</span></span>
+                </div>
+                <p class="footer-desc">Providing high-quality, clinical excellence with a compassionate touch since 2014. Empowering healthier, brighter smiles.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon-link" aria-label="Facebook">🌐</a>
+                    <a href="#" class="social-icon-link" aria-label="Instagram">📸</a>
+                    <a href="#" class="social-icon-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-icon-link" aria-label="LinkedIn">🔗</a>
+                </div>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>Treatments</h4>
+                <ul>
+                    <li><a href="#services">Teeth Cleaning & Hygiene</a></li>
+                    <li><a href="#services">Smile Designing & Veneers</a></li>
+                    <li><a href="#services">Dental Implants (MDS)</a></li>
+                    <li><a href="#services">Clear Aligners (Invisalign)</a></li>
+                    <li><a href="#services">Kids Dental Health</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">Meet Dr. Suresh Kumar</a></li>
+                    <li><a href="#quiz">Free Smile Assessment</a></li>
+                    <li><a href="#booking">Book Appointment</a></li>
+                    <li><a href="#faq">Clinic FAQs</a></li>
+                    <li><a href="#contact">Emergency Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copyright-bar">
+            <div class="container copyright-container">
+                <p>&copy; 2026 SK Dental Clinic. All Rights Reserved. Designed for premium dental experiences.</p>
+                <p>Dental Registration: Reg No. 12345/A</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
